@@ -1,6 +1,6 @@
 ========================================================================
 ARES SDR  —  PROTOCOL 1 EDITION  —  by N2MDX Unlimited
-Version 1.0.243  (December 2026)
+Version 1.0.245  (December 2026)
 ========================================================================
 
 ARES SDR (Protocol 1) is the classic OpenHPSDR Protocol 1 edition of
